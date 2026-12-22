@@ -67,11 +67,11 @@ button,input{font:inherit;color:inherit}
 .btn-text:hover{color:var(--fc-primary)}
 .menu-btn{display:none;width:42px;height:42px;border:0;background:transparent;padding:10px;cursor:pointer;flex-direction:column;justify-content:center;gap:5px}
 .menu-btn span{display:block;height:2px;border-radius:2px;background:var(--fc-ink);transition:transform .2s,opacity .2s}
-.nav-row{display:flex;align-items:center;justify-content:center;gap:44px;min-height:55px}
+.nav-row{display:flex;align-items:center;justify-content:flex-start;gap:44px;min-height:55px}
 .nav-row a{position:relative;display:inline-flex;align-items:center;min-height:55px;padding:0;font-size:17px;font-weight:500;color:var(--fc-ink);white-space:nowrap;transition:color .15s}
 .nav-row a:hover{color:var(--fc-primary)}
 .nav-row a.active{font-weight:700;color:var(--fc-ink)}
-.nav-row a.active::after{content:"";position:absolute;left:0;right:0;bottom:0;height:4px;border-radius:2px;background:var(--fc-ink)}
+.nav-row a.active::after{content:"";position:absolute;left:0;right:0;bottom:0;height:4px;border-radius:2px;background:var(--fc-ink)}.nav-row a{padding:0 2px}
 
 /* Home hero — LMS rhythm */
 .home-hero{background:var(--fc-white);padding:72px 0 56px;text-align:center;border-bottom:1px solid var(--fc-gray-100)}
