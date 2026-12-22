@@ -1,0 +1,294 @@
+<!doctype html>
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>토큰 순삭러 필독! Claude 아껴 쓰는 무료/저비용 AI 코딩 환경 세팅법 ✨ | MAPIL CLASS 블로그</title><meta name="description" content="단순 작업까지 Claude에 맡기다 토큰이 바닥나는 분들을 위해, OpenCode와 NVIDIA NIM으로 무료·저비용 AI 코딩 환경을 세팅하는 방법을 정리했습니다."><meta name="robots" content="index, follow, max-image-preview:large"><link rel="canonical" href="https://blog.futurecraft.kr/claude-low-cost-ai-coding-setup.html"><meta property="og:type" content="article"><meta property="og:site_name" content="MAPIL CLASS 블로그"><meta property="og:locale" content="ko_KR"><meta property="og:title" content="토큰 순삭러 필독! Claude 아껴 쓰는 무료/저비용 AI 코딩 환경 세팅법 ✨"><meta property="og:description" content="단순 작업까지 Claude에 맡기다 토큰이 바닥나는 분들을 위해, OpenCode와 NVIDIA NIM으로 무료·저비용 AI 코딩 환경을 세팅하는 방법을 정리했습니다."><meta property="og:url" content="https://blog.futurecraft.kr/claude-low-cost-ai-coding-setup.html"><meta property="og:image" content="https://blog.futurecraft.kr/og-claude-low-cost-ai-coding-setup.svg"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="토큰 순삭러 필독! Claude 아껴 쓰는 무료/저비용 AI 코딩 환경 세팅법 ✨"><meta name="twitter:description" content="단순 작업까지 Claude에 맡기다 토큰이 바닥나는 분들을 위해, OpenCode와 NVIDIA NIM으로 무료·저비용 AI 코딩 환경을 세팅하는 방법을 정리했습니다."><meta name="twitter:image" content="https://blog.futurecraft.kr/og-claude-low-cost-ai-coding-setup.svg"><meta name="theme-color" content="#ffffff"><link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="alternate" type="application/rss+xml" title="MAPIL CLASS 블로그" href="/rss.xml"><link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css"><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@1,600&family=Montserrat:wght@700;800&family=Noto+Sans+KR:wght@400;500;600;700;800&display=swap"><link rel="stylesheet" href="/styles.css"><script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","headline":"토큰 순삭러 필독! Claude 아껴 쓰는 무료/저비용 AI 코딩 환경 세팅법 ✨","description":"단순 작업까지 Claude에 맡기다 토큰이 바닥나는 분들을 위해, OpenCode와 NVIDIA NIM으로 무료·저비용 AI 코딩 환경을 세팅하는 방법을 정리했습니다.","image":["https://blog.futurecraft.kr/og-claude-low-cost-ai-coding-setup.svg"],"datePublished":"2026-05-01T09:00:00+09:00","dateModified":"2026-05-01T09:00:00+09:00","inLanguage":"ko-KR","mainEntityOfPage":{"@type":"WebPage","@id":"https://blog.futurecraft.kr/claude-low-cost-ai-coding-setup.html"},"author":{"@type":"Person","name":"매필녀"},"publisher":{"@type":"Organization","name":"주식회사 퓨처크래프트","url":"https://futurecraft.kr","logo":{"@type":"ImageObject","url":"https://blog.futurecraft.kr/favicon.svg"}},"articleSection":"AI 실무","keywords":"Claude, OpenCode, NVIDIA NIM","wordCount":1429}</script></head><body><a class="skip" href="#main">본문 바로가기</a><header class="site-header"><div class="container"><div class="header-top"><a class="logo" href="https://futurecraft.kr/main" aria-label="MAPIL CLASS 홈"><span class="m">MAPIL</span>&nbsp;<span class="c">CLASS</span></a><div class="header-cta"><a class="btn btn-primary" href="https://futurecraft.kr/main#ebook">무료 전자책 받기</a><a class="btn-text" href="https://futurecraft.kr/login">로그인/회원가입</a><button type="button" class="menu-btn" aria-label="메뉴 열기" aria-expanded="false" aria-controls="globalNav"><span></span><span></span><span></span></button></div></div><nav class="nav-row" id="globalNav" aria-label="전체 메뉴"><a href="https://futurecraft.kr/main">홈</a><a href="https://futurecraft.kr/campus">클래스</a><a href="https://futurecraft.kr/instructor">강사</a><a href="https://futurecraft.kr/instructor/apply">강사 지원</a><a href="https://futurecraft.kr/community">커뮤니티</a><a href="/" class="active" aria-current="page">블로그</a><a href="https://futurecraft.kr/main#faq">FAQ</a></nav></div></header><main id="main"><div class="article-wrap"><div class="container"><article class="article"><nav class="breadcrumb" aria-label="현재 위치"><a href="/">홈</a><span class="sep">›</span><a href="/?cat=ai">AI 실무</a><span class="sep">›</span><span aria-current="page">토큰 순삭러 필독! Claude 아껴 쓰는 무료/저비용 AI 코딩 환경 세팅법 ✨</span></nav><header class="article-head"><span class="pill cat-ai">AI 실무</span><h1>토큰 순삭러 필독! Claude 아껴 쓰는 무료/저비용 AI 코딩 환경 세팅법 ✨</h1><div class="article-byline"><div class="avatar" aria-hidden="true">M</div><div><div class="byline-name">매필녀<small>MAPIL CLASS</small></div><div class="meta"><time datetime="2026-05-01">2026.05.01 발행</time><span class="dot">4분 읽기</span></div></div></div></header><div class="article-cover"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" preserveAspectRatio="xMidYMid meet" role="img" aria-label="Claude 토큰 아끼는 표지"><defs><linearGradient id="gc30" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1b64da"/><stop offset=".6" stop-color="#3182f6"/><stop offset="1" stop-color="#7db3ff"/></linearGradient><pattern id="pgc30" width="28" height="28" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.4" fill="#fff" opacity=".16"/></pattern></defs><rect width="800" height="500" fill="url(#gc30)"/><rect width="800" height="500" fill="url(#pgc30)"/><circle cx="690" cy="90" r="190" fill="#fff" opacity=".08"/><circle cx="740" cy="420" r="120" fill="#fff" opacity=".07"/><circle cx="560" cy="330" r="60" fill="#fff" opacity=".05"/><g transform="translate(56 52)"><rect width="150" height="36" rx="18" fill="#fff" opacity=".18"/><text x="75" y="24" font-size="16" font-weight="700" fill="#fff" text-anchor="middle" font-family="Pretendard, Noto Sans KR, sans-serif">AI 실무</text></g><g transform="translate(660 50) scale(3.4)" fill="none" stroke="#fff" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" opacity=".85"><path d="M4 7h16a1 1 0 011 1v8a1 1 0 01-1 1H4a1 1 0 01-1-1V8a1 1 0 011-1z M8 11h8"/></g><g font-family="Pretendard, Noto Sans KR, sans-serif"><text x="56" y="260" font-size="46" font-weight="800" fill="#fff" letter-spacing="-1.5">Claude 토큰 아끼는</text><text x="56" y="318" font-size="46" font-weight="800" fill="#fff" letter-spacing="-1.5">무료 AI 코딩 세팅</text></g><text x="56" y="452" font-size="18" font-weight="800" fill="#fff" opacity=".75" letter-spacing="-.5" font-family="Pretendard, Noto Sans KR, sans-serif">MAPIL <tspan opacity=".8">CLASS</tspan> BLOG</text></svg></div><div class="prose">
+<p>안녕하세요.<br />
+매필녀입니다.</p>
+<p>오늘은 AI 자동화하다가 지갑이 먼저 자동화되는 상황을 막는 방법을 정리해보겠습니다.</p>
+<p>Claude Code, 정말 좋습니다.<br />
+그런데 문서 요약, 자료 정리, 반복 분석 같은 단순 작업까지 전부 Claude로 돌리면 생각보다 토큰이 너무 빨리 사라집니다.</p>
+<figure class="article-figure"><img src="/images/claude-low-cost-ai-coding-setup/image-001.png" alt="정말 흔한 고민들" loading="lazy" decoding="async"><figcaption>정말 흔한 고민들</figcaption></figure>
+<p>큰맘먹고 결제했는데도<strong>“뭘 했다고 왜 벌써 제한이 걸리지?”</strong><br />
+싶은 순간이 비일비재 합니다.</p>
+<p>보통 원인은 단순 작업이더라도, Claude의 토큰을 무분별하게 사용을 하다보니 <strong>정작 중요한 업무를 하게 될 때는 쓰지 못한다는 것이었죠.</strong></p>
+<p>꼭 클로드코드가 아니라 다양한 무료 AI 코딩 모델을 사용하는 방법을 배워서 적재 적소에 쓸 수 있도록 사용하는 방법을 아셔야합니다.</p>
+<p><strong>Claude Code = 중요한 추론과 최종 검토OpenCode + NVIDIA NIM = 단순 반복 작업 처리</strong></p>
+<p>즉, 비싼 AI와 저비용 AI의 역할을 나눠서<br />
+전체 토큰 사용량과 비용을 줄이는 방식입니다.</p>
+<p>이번 글을 읽으면, 저처럼 큰 비용을 치루시지 않고 유료급 모델을 무료로 어느정도 적재적소로 활용하시면서 비용 생산성까지 챙기는 스마트한 AI 인재가 되실 수 있을 겁니다.</p>
+<p>*<strong>새로운 방식을 셋팅하는 것이다 보니 처음엔 익숙하지 않을 수 있습니다. 하지만 이번 방법은 정말 확장성이 좋으니 꼭정독해주세요!</strong></p>
+<hr />
+<h2>OpenCode + NVIDIA NIM으로 무료/저비용 AI 코딩 환경 세팅하기</h2>
+<hr />
+<h2>1. 무료로 정말 사용할 수 있나요?</h2>
+<p>NVIDIA는 개발자가 다양한 AI 모델을 체험하고 테스트할 수 있도록 NVIDIA Build(<a href="http://build.nvidia.com/" target="_blank" rel="noopener">build.nvidia.com</a>) 플랫폼을 통해 무료 API 크레딧과 액세스를 제공합니다.</p>
+<p>실제로 계정 인증만 하면 자유롭게 몇십 종의 고급 추론 모델부터 경량 모델까지 API를 무료로 사용할 수 있도록 현재 열어두었습니다. (엔비디아 짱..!!!!!)</p>
+<p>간단한 작업 정도는 해당 방법으로 얼마든지 사용이 가능하고, 토큰 비용을 정말 크게 줄여주는 일등 공신 방법입니다.</p>
+<ul>
+<li>사용 제한 (Rate Limits): 무료 Tier는 크레딧이 만료되지는 않지만, 분당 요청 수(RPM)에 제한이 있습니다. 개인을 위한 기본 제한은 대략 <strong>분당 40 요청 (RPM)</strong>입니다.</li>
+</ul>
+<hr />
+<h2>2. 전체 구조 이해하기</h2>
+<p>저희가 해볼 방식은 아래와 같습니다.</p>
+<h2>기존 방식</h2>
+<div class="prompt"><div class="prompt-head">프롬프트</div><pre>내 업무 폴더
+→ Claude Code
+→ 모든 작업을 Claude가 처리
+→ 토큰 빠르게 소진</pre></div>
+<h2>바꿔볼 방식</h2>
+<div class="prompt"><div class="prompt-head">프롬프트</div><pre>내 업무 폴더
+→ OpenCode
+→ NVIDIA NIM API
+→ Nemotron 모델이 단순 작업 처리</pre></div>
+<h2>추천 작업 분배</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>작업 유형</th>
+<th>추천 모델</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>문서 요약</td>
+<td>NVIDIA Nemotron</td>
+</tr>
+<tr>
+<td>자료 정리</td>
+<td>NVIDIA Nemotron</td>
+</tr>
+<tr>
+<td>반복 분석</td>
+<td>NVIDIA Nemotron</td>
+</tr>
+<tr>
+<td>초안 작성</td>
+<td>NVIDIA Nemotron</td>
+</tr>
+<tr>
+<td>간단한 코드 설명</td>
+<td>NVIDIA Nemotron</td>
+</tr>
+<tr>
+<td>복잡한 코드 수정</td>
+<td>Claude</td>
+</tr>
+<tr>
+<td>최종 검토</td>
+<td>Claude</td>
+</tr>
+<tr>
+<td>중요한 추론</td>
+<td>Claude</td>
+</tr>
+</tbody>
+</table></div>
+<hr />
+<p>위 처럼 간단한 작업들은 NVIDIA의 Nemotron 이라는 모델을 사용할 예정입니다.</p>
+<p>실제로 Claude Code 와 비교해봤을 때, Sonnet 모델 과는 확연한 성능 차이가 느껴질 정도로 성능이 우수합니다.</p>
+<h2>3. 준비물</h2>
+<h2>필수 준비물</h2>
+<ol>
+<li>
+<p>Node.js</p>
+</li>
+<li>
+<p>Git 또는 WSL/Git Bash</p>
+</li>
+<li>
+<p>OpenCode</p>
+</li>
+<li>
+<p>NVIDIA 계정</p>
+</li>
+<li>
+<p>NVIDIA API Key</p>
+</li>
+<li>
+<p>작업할 프로젝트 폴더</p>
+</li>
+</ol>
+<hr />
+<h2>4. NVIDIA API Key 발급하기</h2>
+<h2>Step 1. NVIDIA API Catalog 접속</h2>
+<p>먼저 아래 엔비디아 페이지로 이동합니다.</p>
+<p><a href="https://build.nvidia.com/" target="_blank" rel="noopener">https://build.nvidia.com/</a></p>
+<h2>Step 2. 회원가입</h2>
+<figure class="article-figure"><img src="/images/claude-low-cost-ai-coding-setup/image-002.png" alt="" loading="lazy" decoding="async"></figure>
+<p>회원 가입을 눌러서 이메일을 입력합니다.</p>
+<figure class="article-figure"><img src="/images/claude-low-cost-ai-coding-setup/image-003.png" alt="이메일 주소 확인을 누르면, 내 계정 보안 설정이 나옵니다." loading="lazy" decoding="async"><figcaption>이메일 주소 확인을 누르면, 내 계정 보안 설정이 나옵니다.</figcaption></figure>
+<figure class="article-figure"><img src="/images/claude-low-cost-ai-coding-setup/image-004.png" alt="" loading="lazy" decoding="async"></figure>
+<p>일단, "나중에" 를 눌러주세요.</p>
+<h2>Step 3. 모델 검색</h2>
+<p>검색창에 아래 모델명을 검색합니다.</p>
+<p>nemotron-3-nano-omni-30b-a3b-reasoning</p>
+<figure class="article-figure"><img src="/images/claude-low-cost-ai-coding-setup/image-005.png" alt="" loading="lazy" decoding="async"></figure>
+<p>모델명이 길기 때문에, 검색이 안 되면 아래 키워드로 나눠서 검색합니다.</p>
+<p>nemotron<br />
+nano<br />
+reasoning<br />
+NVIDIA NIM</p>
+<p>잘 찾아오셨으면, 해당 창이 뜹니다.</p>
+<figure class="article-figure"><img src="/images/claude-low-cost-ai-coding-setup/image-006.png" alt="" loading="lazy" decoding="async"></figure>
+<h2>Step 4. API Key 발급</h2>
+<p>모델 페이지에서 "View Code" 버튼을 찾습니다.</p>
+<figure class="article-figure"><img src="/images/claude-low-cost-ai-coding-setup/image-007.png" alt="" loading="lazy" decoding="async"></figure>
+<p>그리고 Generate API Key 를 클릭합니다.</p>
+<figure class="article-figure"><img src="/images/claude-low-cost-ai-coding-setup/image-008.png" alt="" loading="lazy" decoding="async"></figure>
+<p>여기서 아래 Generate API Key로 발급된 키는 보통 이런 형태입니다.</p>
+<div class="prompt"><div class="prompt-head">프롬프트</div><pre>nvapi-xxxxxxxxxxxxxxxx</pre></div>
+<p>이 키는 절대 공개하면 안 됩니다. 이 키를 복사해서 저장해주세요.</p>
+<figure class="article-figure"><img src="/images/claude-low-cost-ai-coding-setup/image-009.png" alt="" loading="lazy" decoding="async"></figure>
+<hr />
+<h2>5. OpenCode 설치하기</h2>
+<h2>방법 A. WSL / macOS / Linux</h2>
+<p>터미널에서 실행합니다.</p>
+<div class="prompt"><div class="prompt-head">터미널</div><pre>curl -fsSL https://opencode.ai/install | bash</pre></div>
+<p>설치 확인:</p>
+<div class="prompt"><div class="prompt-head">터미널</div><pre>opencode --version</pre></div>
+<h2>방법 B. Windows에서 bash 오류가 나는 경우</h2>
+<h3>Windows 사용자 주의</h3>
+<p>PowerShell에서 아래 명령어를 바로 치면 실패할 수 있습니다.</p>
+<div class="prompt"><div class="prompt-head">터미널</div><pre>curl -fsSL https://opencode.ai/install | bash</pre></div>
+<figure class="article-figure"><img src="/images/claude-low-cost-ai-coding-setup/image-010.png" alt="" loading="lazy" decoding="async"></figure>
+<p><strong>bash : 'bash' 용어가 cmdlet, 함수, 스크립트 파일 또는 실행할 수 있는 프로그램 이름으로 인식되지 않습니다</strong></p>
+<p>이건 정상적인 오류입니다.Windows PowerShell에는 bash가 없어서 그렇습니다.</p>
+<p>해결 방법은 2가지입니다.</p>
+<p><strong>방법 1. WSL에서 설치하기방법 2. Git Bash에서 설치하기</strong></p>
+<p>초보자에게는 WSL 방식이 가장 안정적입니다.</p>
+<p>아래 명령어를 windows powershell 창에 입력하세요.</p>
+<div class="prompt"><div class="prompt-head">터미널</div><pre>wsl --install</pre></div>
+<figure class="article-figure"><img src="/images/claude-low-cost-ai-coding-setup/image-011.png" alt="" loading="lazy" decoding="async"></figure>
+<p>설치 후 아래 명령어를 입력해주세요.</p>
+<div class="prompt"><div class="prompt-head">터미널</div><pre>curl -fsSL https://opencode.ai/install | bash</pre></div>
+<figure class="article-figure"><img src="/images/claude-low-cost-ai-coding-setup/image-012.png" alt="" loading="lazy" decoding="async"></figure>
+<hr />
+<p>다 완료되면 아래와 같은 화면이 뜹니다.</p>
+<figure class="article-figure"><img src="/images/claude-low-cost-ai-coding-setup/image-013.png" alt="" loading="lazy" decoding="async"></figure>
+<p>이제 그러면, powershell 창을 닫고, 다시 실행해주세요.</p>
+<p>그리고 아래 명령어를 입력하면 opencode가 실행됩니다.</p>
+<div class="prompt"><div class="prompt-head">터미널</div><pre>wsl</pre></div>
+<div class="prompt"><div class="prompt-head">터미널</div><pre>opencode</pre></div>
+<figure class="article-figure"><img src="/images/claude-low-cost-ai-coding-setup/image-014.png" alt="" loading="lazy" decoding="async"></figure>
+<p>그럼 opencode 환경 완성!</p>
+<p>이게 있으면, 이제 앞으로 무료 모델이나 오픈소스 AI 모델들을 자유롭게 연동이 가능합니다.</p>
+<h2>7. OpenCode에서 NVIDIA NIM 모델 연결하기</h2>
+<p>먼저 모델 선택을 위해서 /connect를 입력합니다.</p>
+<figure class="article-figure"><img src="/images/claude-low-cost-ai-coding-setup/image-015.png" alt="" loading="lazy" decoding="async"></figure>
+<p>nvidia를 입력해주세요.</p>
+<figure class="article-figure"><img src="/images/claude-low-cost-ai-coding-setup/image-016.png" alt="그러면 API KEY 입력하는 곳이 나타납니다. API KEY는 nvidia 사이트에서 가져온걸 그대로 복사 붙혀넣기 해줍니다." loading="lazy" decoding="async"><figcaption>그러면 API KEY 입력하는 곳이 나타납니다. API KEY는 nvidia 사이트에서 가져온걸 그대로 복사 붙혀넣기 해줍니다.</figcaption></figure>
+<figure class="article-figure"><img src="/images/claude-low-cost-ai-coding-setup/image-017.png" alt="API KEY를 잘 입력하면, 이제 모델명을 입력하는 란이 나옵니다. nemotron-3-nano-30b-a3b 파일을 입력합니다." loading="lazy" decoding="async"><figcaption>API KEY를 잘 입력하면, 이제 모델명을 입력하는 란이 나옵니다. nemotron-3-nano-30b-a3b 파일을 입력합니다.</figcaption></figure>
+<figure class="article-figure"><img src="/images/claude-low-cost-ai-coding-setup/image-018.png" alt="" loading="lazy" decoding="async"></figure>
+<p>그리고 엔터를 치면 됩니다. 모델의 추론 수준을 입력하는 창이 뜨는데, medium, high, low 중에서 작업의 난이도에 따라서 선택하면 됩니다. 저는 medium 을 선택해보겠습니다.</p>
+<h2>8. 첫 실행 프롬프트 예시</h2>
+<p>간단하게 <strong>"폴더 경로 위치를 입력하고, 이 폴더에 있는 텍스트를 모두 요약해서 정리해줘"</strong>라고 해봅시다.</p>
+<p>그러면 폴더 안의 텍스트들을 모두 분석해서 아래처럼 정리를 해줍니다.</p>
+<figure class="article-figure"><img src="/images/claude-low-cost-ai-coding-setup/image-019.png" alt="" loading="lazy" decoding="async"></figure>
+<h3>예시 프롬프트</h3>
+<p>현재 폴더 구조를 읽고, 이 프로젝트가 어떤 구조인지 요약해줘.<br />
+파일을 수정하지 말고 먼저 설명만 해줘.</p>
+<p><strong>문서 요약용:</strong></p>
+<p>docs 폴더 안의 문서를 읽고 핵심 내용을 5개로 요약해줘.<br />
+수정하지 말고 요약만 해줘.</p>
+<p><strong>자료 정리용:</strong></p>
+<p>이 프로젝트의 README와 docs 폴더를 읽고,<br />
+초보자가 이해할 수 있도록 설치 방법, 실행 방법, 주요 기능을 표로 정리해줘.</p>
+<p><strong>반복 분석용:</strong></p>
+<p>이 폴더 안의 문서들을 훑어보고,<br />
+반복적으로 등장하는 핵심 개념, 문제점, 개선 아이디어를 정리해줘.</p>
+<p><strong>초안 작성용:</strong></p>
+<p>이 프로젝트를 소개하는 블로그 초안을 작성해줘.<br />
+대상은 AI 자동화에 관심 있는 비개발자야.<br />
+톤은 쉽고 실전적으로 작성해줘.</p>
+<hr />
+<h2>추천 사용 패턴</h2>
+<h2>패턴 1. 먼저 NVIDIA 모델로 초안 만들기</h2>
+<p>1차 요약<br />
+1차 정리<br />
+1차 초안<br />
+반복 자료 분석</p>
+<p>이런 작업은 NVIDIA 모델에 맡깁니다.</p>
+<h2>패턴 2. 중요한 판단만 Claude로 넘기기</h2>
+<p>최종 구조 검토<br />
+논리 오류 검토<br />
+코드 수정 방향 판단<br />
+복잡한 에러 해결</p>
+<p>이런 작업은 Claude에 맡깁니다.</p>
+<h2>패턴 3. 역할 분리</h2>
+<p>NVIDIA 모델 = 빠른 실무 직원<br />
+Claude = 시니어 검토자</p>
+<p>이렇게 쓰면 비용 구조가 훨씬 좋아집니다.</p>
+<hr />
+<h2>실전 명령어 예시</h2>
+<h2>문서 요약</h2>
+<p>현재 폴더의 markdown 문서들을 읽고,<br />
+각 문서별로 핵심 내용을 3줄씩 요약해줘.<br />
+그리고 전체 공통 주제를 마지막에 정리해줘.</p>
+<h2>코드 설명</h2>
+<p>src 폴더의 주요 파일을 분석해서,<br />
+각 파일의 역할을 표로 정리해줘.<br />
+아직 코드는 수정하지 마.</p>
+<h2>반복 작업</h2>
+<p>이 프로젝트에서 중복되는 함수명, 반복되는 로직, 정리하면 좋은 부분을 찾아줘.<br />
+수정 전 제안만 해줘.</p>
+<h2>초안 작성</h2>
+<p>이 프로젝트를 바탕으로 사용법 문서를 작성해줘.<br />
+설치 방법, 실행 방법, 자주 막히는 오류, 해결 방법 순서로 정리해줘.</p>
+<h2>비용 절약형 프롬프트</h2>
+<p>중요한 추론은 하지 말고,<br />
+문서의 사실 기반 요약과 구조화만 해줘.<br />
+불확실한 내용은 추측하지 말고 '확인 필요'라고 표시해줘.</p>
+<hr />
+<h2>모델 분배 기준</h2>
+<h2>NVIDIA 모델로 보내도 좋은 작업</h2>
+<p>문서 요약</p>
+<p>PDF 내용 정리</p>
+<p>회의록 정리</p>
+<p>README 초안</p>
+<p>설치 가이드 초안</p>
+<p>반복되는 에러 로그 요약</p>
+<p>폴더 구조 설명</p>
+<p>간단한 코드 설명</p>
+<h2>Claude로 보내는 게 좋은 작업</h2>
+<p>복잡한 버그 수정</p>
+<p>아키텍처 설계</p>
+<p>보안 이슈 판단</p>
+<p>최종 코드 리뷰</p>
+<p>중요한 논문 논리 검토</p>
+<p>복잡한 추론</p>
+<p>실패하면 큰 비용이 드는 작업</p>
+<hr />
+<h2>최종 요약</h2>
+<ol>
+<li>
+<p>NVIDIA <a href="http://build.nvidia.com/" target="_blank" rel="noopener">build.nvidia.com</a>에서 API Key 발급</p>
+</li>
+<li>
+<p>nemotron-3-nano-omni-30b-a3b-reasoning 모델 선택</p>
+</li>
+<li>
+<p>OpenCode 설치</p>
+</li>
+<li>
+<p>OpenCode에서 NVIDIA 모델 선택</p>
+</li>
+<li>
+<p>단순 작업은 NVIDIA 모델로 처리</p>
+</li>
+<li>
+<p>중요한 추론과 최종 검토만 Claude로 처리</p>
+</li>
+</ol>
+<p>Claude는 여전히 강력합니다.<br />
+하지만 문서 요약, 자료 정리, 반복 분석, 초안 작성 같은 단순 작업까지 전부 Claude로 처리할 필요는 없습니다.</p>
+<p>AI를 잘 쓰는 사람은 단순히 좋은 모델을 아는 사람이 아닙니다.<br />
+어떤 작업을 어떤 모델에게 맡길지 설계할 줄 아는 사람입니다.</p>
+<p><strong>이제부터는 AI를 많이 쓰는 것보다,<br />
+AI를 생산성 있게 사용하는 구조를 만들어보세요 :)</strong></p>
+<p>클로드 코드 관련 AI 질문은 아래 단톡방에서 정보를 공유하고 있습니다.</p>
+<p>오늘 포스팅 관련해서는 아래에서 질문해주세요!</p>
+<p><a href="https://open.kakao.com/o/gvR3ZQmf" target="_blank" rel="noopener">https://open.kakao.com/o/gvR3ZQmf</a></p>
+<p>코드 1025</p>
+<p>연구자를 위한 클로드 코드 무료 라이브를 오늘 오후 8시에 진행합니다.</p>
+<p><a href="https://bagstrap.liveklass.com/classes/295232" target="_blank" rel="noopener">https://bagstrap.liveklass.com/classes/295232</a></p>
+<p><strong>매필녀 인스타그램</strong></p>
+<p>https://www.instagram.com/mapilnyeo</p><p class="source-note">원문: <a href="https://maily.so/mapilnyeo/posts/92zek8vdzep" target="_blank" rel="noopener">매필녀 뉴스레터</a></p>
+</div><div class="article-tags tags"><a href="/?q=Claude"><span>#Claude</span></a><a href="/?q=OpenCode"><span>#OpenCode</span></a><a href="/?q=NVIDIA NIM"><span>#NVIDIA NIM</span></a></div><aside class="post-cta"><div><h2>AI 실무, 제대로 배우고 싶다면</h2><p>나에게 맞는 클래스를 MAPIL CLASS에서 찾아보세요.</p></div><a class="btn btn-primary btn-lg" href="https://futurecraft.kr">MAPIL CLASS 강의 보러가기 →</a></aside><nav class="post-nav" aria-label="이전/다음 글"><a class="prev" href="/viral-animal-ai-prompt.html"><div class="dir">← 이전 글</div><div class="t">조회수 100만, 요즘 핫한 동물 AI 프롬프트</div></a><a class="next" href="/student-review-ai-work-routine.html"><div class="dir">다음 글 →</div><div class="t">[샘플 후기] 막연했던 AI 공부가 &#x27;매일 쓰는 업무 루틴&#x27;이 되기까지</div></a></nav></article><section class="related"><h2>함께 읽으면 좋은 글</h2><div class="grid"><a class="card" href="/ai-workflow-automation-guide.html" data-cat="ai" data-search="ai 업무 자동화 입문 가이드: 반복 업무부터 줄이는 5단계 자동화는 거창한 개발이 아니라 &#x27;반복되는 일&#x27;을 찾아내는 데서 시작합니다. 직장인이 이번 주부터 적용할 수 있는 5단계 순서를 정리했습니다. ai 실무 업무 자동화 chatgpt 생산성"><div class="thumb"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" preserveAspectRatio="xMidYMid meet" role="img" aria-label="AI 업무 자동화 표지"><defs><linearGradient id="gr100" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1b64da"/><stop offset=".6" stop-color="#3182f6"/><stop offset="1" stop-color="#7db3ff"/></linearGradient><pattern id="pgr100" width="28" height="28" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.4" fill="#fff" opacity=".16"/></pattern></defs><rect width="800" height="500" fill="url(#gr100)"/><rect width="800" height="500" fill="url(#pgr100)"/><circle cx="690" cy="90" r="190" fill="#fff" opacity=".08"/><circle cx="740" cy="420" r="120" fill="#fff" opacity=".07"/><circle cx="560" cy="330" r="60" fill="#fff" opacity=".05"/><g transform="translate(56 52)"><rect width="150" height="36" rx="18" fill="#fff" opacity=".18"/><text x="75" y="24" font-size="16" font-weight="700" fill="#fff" text-anchor="middle" font-family="Pretendard, Noto Sans KR, sans-serif">AI 실무</text></g><g transform="translate(660 50) scale(3.4)" fill="none" stroke="#fff" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" opacity=".85"><path d="M4 7h16a1 1 0 011 1v8a1 1 0 01-1 1H4a1 1 0 01-1-1V8a1 1 0 011-1z M8 11h8"/></g><g font-family="Pretendard, Noto Sans KR, sans-serif"><text x="56" y="260" font-size="46" font-weight="800" fill="#fff" letter-spacing="-1.5">AI 업무 자동화</text><text x="56" y="318" font-size="46" font-weight="800" fill="#fff" letter-spacing="-1.5">5단계 가이드</text></g><text x="56" y="452" font-size="18" font-weight="800" fill="#fff" opacity=".75" letter-spacing="-.5" font-family="Pretendard, Noto Sans KR, sans-serif">MAPIL <tspan opacity=".8">CLASS</tspan> BLOG</text></svg></div><div class="card-body"><div class="card-top"><span class="pill cat-ai">AI 실무</span></div><h3>AI 업무 자동화 입문 가이드: 반복 업무부터 줄이는 5단계</h3><p class="summary">자동화는 거창한 개발이 아니라 &#x27;반복되는 일&#x27;을 찾아내는 데서 시작합니다. 직장인이 이번 주부터 적용할 수 있는 5단계 순서를 정리했습니다.</p><div class="meta"><time datetime="2026-12-22">2026.12.22</time><span class="dot">2분 읽기</span></div><div class="tags" style="margin-top:10px"><span>#업무 자동화</span><span>#ChatGPT</span><span>#생산성</span></div></div></a><a class="card" href="/prompt-writing-5-principles.html" data-cat="ai" data-search="실무에서 바로 쓰는 프롬프트 작성 5가지 원칙 같은 ai라도 어떻게 묻느냐에 따라 결과가 크게 달라집니다. 역할, 맥락, 형식, 예시, 검증까지 실무 프롬프트를 안정적으로 만드는 다섯 가지 원칙을 소개합니다. ai 실무 프롬프트 chatgpt 실무 팁"><div class="thumb"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" preserveAspectRatio="xMidYMid meet" role="img" aria-label="프롬프트 작성 표지"><defs><linearGradient id="gr101" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#4b3fc7"/><stop offset=".6" stop-color="#6d5df0"/><stop offset="1" stop-color="#a99bff"/></linearGradient><pattern id="pgr101" width="28" height="28" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.4" fill="#fff" opacity=".16"/></pattern></defs><rect width="800" height="500" fill="url(#gr101)"/><rect width="800" height="500" fill="url(#pgr101)"/><circle cx="690" cy="90" r="190" fill="#fff" opacity=".08"/><circle cx="740" cy="420" r="120" fill="#fff" opacity=".07"/><circle cx="560" cy="330" r="60" fill="#fff" opacity=".05"/><g transform="translate(56 52)"><rect width="150" height="36" rx="18" fill="#fff" opacity=".18"/><text x="75" y="24" font-size="16" font-weight="700" fill="#fff" text-anchor="middle" font-family="Pretendard, Noto Sans KR, sans-serif">AI 실무</text></g><g transform="translate(660 50) scale(3.4)" fill="none" stroke="#fff" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" opacity=".85"><path d="M4 5h16a1 1 0 011 1v10a1 1 0 01-1 1H9l-5 4V6a1 1 0 011-1z M8 9h8M8 13h5"/></g><g font-family="Pretendard, Noto Sans KR, sans-serif"><text x="56" y="260" font-size="46" font-weight="800" fill="#fff" letter-spacing="-1.5">프롬프트 작성</text><text x="56" y="318" font-size="46" font-weight="800" fill="#fff" letter-spacing="-1.5">5가지 원칙</text></g><text x="56" y="452" font-size="18" font-weight="800" fill="#fff" opacity=".75" letter-spacing="-.5" font-family="Pretendard, Noto Sans KR, sans-serif">MAPIL <tspan opacity=".8">CLASS</tspan> BLOG</text></svg></div><div class="card-body"><div class="card-top"><span class="pill cat-ai">AI 실무</span></div><h3>실무에서 바로 쓰는 프롬프트 작성 5가지 원칙</h3><p class="summary">같은 AI라도 어떻게 묻느냐에 따라 결과가 크게 달라집니다. 역할, 맥락, 형식, 예시, 검증까지 실무 프롬프트를 안정적으로 만드는 다섯 가지 원칙을 소개합니다.</p><div class="meta"><time datetime="2026-12-20">2026.12.20</time><span class="dot">2분 읽기</span></div><div class="tags" style="margin-top:10px"><span>#프롬프트</span><span>#ChatGPT</span><span>#실무 팁</span></div></div></a><a class="card" href="/office-worker-ai-side-project.html" data-cat="career" data-search="직장인을 위한 ai 사이드 프로젝트 시작법: 퇴근 후 1시간 활용하기 본업을 유지하면서 ai로 새로운 시도를 해보고 싶은 직장인을 위해, 주제 선정부터 첫 결과물을 공개하기까지의 현실적인 순서를 정리했습니다. 커리어·수익화 직장인 사이드 프로젝트 커리어"><div class="thumb"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" preserveAspectRatio="xMidYMid meet" role="img" aria-label="퇴근 후 1시간 표지"><defs><linearGradient id="gr102" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0b7a6e"/><stop offset=".6" stop-color="#15a896"/><stop offset="1" stop-color="#6fd8c8"/></linearGradient><pattern id="pgr102" width="28" height="28" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.4" fill="#fff" opacity=".16"/></pattern></defs><rect width="800" height="500" fill="url(#gr102)"/><rect width="800" height="500" fill="url(#pgr102)"/><circle cx="690" cy="90" r="190" fill="#fff" opacity=".08"/><circle cx="740" cy="420" r="120" fill="#fff" opacity=".07"/><circle cx="560" cy="330" r="60" fill="#fff" opacity=".05"/><g transform="translate(56 52)"><rect width="150" height="36" rx="18" fill="#fff" opacity=".18"/><text x="75" y="24" font-size="16" font-weight="700" fill="#fff" text-anchor="middle" font-family="Pretendard, Noto Sans KR, sans-serif">커리어·수익화</text></g><g transform="translate(660 50) scale(3.4)" fill="none" stroke="#fff" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" opacity=".85"><path d="M12 3l2 6h6l-5 4 2 6-5-3.5L5 19l2-6-5-4h6z"/></g><g font-family="Pretendard, Noto Sans KR, sans-serif"><text x="56" y="260" font-size="46" font-weight="800" fill="#fff" letter-spacing="-1.5">퇴근 후 1시간</text><text x="56" y="318" font-size="46" font-weight="800" fill="#fff" letter-spacing="-1.5">AI 사이드 프로젝트</text></g><text x="56" y="452" font-size="18" font-weight="800" fill="#fff" opacity=".75" letter-spacing="-.5" font-family="Pretendard, Noto Sans KR, sans-serif">MAPIL <tspan opacity=".8">CLASS</tspan> BLOG</text></svg></div><div class="card-body"><div class="card-top"><span class="pill cat-career">커리어·수익화</span></div><h3>직장인을 위한 AI 사이드 프로젝트 시작법: 퇴근 후 1시간 활용하기</h3><p class="summary">본업을 유지하면서 AI로 새로운 시도를 해보고 싶은 직장인을 위해, 주제 선정부터 첫 결과물을 공개하기까지의 현실적인 순서를 정리했습니다.</p><div class="meta"><time datetime="2026-12-18">2026.12.18</time><span class="dot">1분 읽기</span></div><div class="tags" style="margin-top:10px"><span>#직장인</span><span>#사이드 프로젝트</span><span>#커리어</span></div></div></a></div></section></div></div><section class="container"><div class="cta-banner"><div class="txt"><div class="kicker">MAPIL CLASS</div><h2>AI 실무, 혼자 고민하지 마세요<br>MAPIL CLASS에서 바로 시작하기</h2><p>ChatGPT 기초부터 나만의 AI 에이전트까지, 나에게 맞는 클래스를 만나보세요.</p></div><div class="actions"><a class="btn btn-yellow btn-lg" href="https://futurecraft.kr">강의 보러가기 →</a><a class="btn btn-white btn-lg" href="https://futurecraft.kr">무료 전자책 받기</a></div></div></section></main><footer class="site-footer"><div class="container footer-inner"><div class="footer-top"><div><a class="footer-logo" href="https://futurecraft.kr/main" aria-label="MAPIL CLASS 홈"><span class="m">MAPIL</span>&nbsp;<span class="c">CLASS</span></a><div class="footer-info">회사명 : 주식회사 퓨처크래프트 | 대표 : 임수정<br>사업자등록번호 : 291-87-03579 | 주소 : 서울특별시 광진구 천호대로 536, 7층 730호<br>TEL : 0507-0178-6962 | 이메일 : <a href="mailto:help@futurecraft.kr">help@futurecraft.kr</a><br>© 2026 MAPIL CLASS. All rights reserved.</div></div><nav class="footer-links" aria-label="푸터 메뉴"><a href="https://futurecraft.kr/terms?tab=0">이용약관</a><a href="https://futurecraft.kr/terms?tab=1">개인정보 처리방침</a><a href="https://futurecraft.kr/instructor/apply">강사 지원</a><a href="http://pf.kakao.com/_GJhxhX/chat" target="_blank" rel="noopener">1:1 문의</a></nav></div><div class="footer-tagline" aria-hidden="true">Your Class, Your Way.</div></div></footer><script>(function(){var btn=document.querySelector(".menu-btn");var nav=document.getElementById("globalNav");if(!btn||!nav)return;btn.addEventListener("click",function(){var open=document.body.classList.toggle("nav-open");btn.setAttribute("aria-expanded",open?"true":"false");btn.setAttribute("aria-label",open?"메뉴 닫기":"메뉴 열기");});})();</script></body></html>

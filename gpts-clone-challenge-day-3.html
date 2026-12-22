@@ -1,0 +1,267 @@
+<!doctype html>
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>[복제인간 GPTs 챌린지] 3일차 | MAPIL CLASS 블로그</title><meta name="description" content="마크다운·프롬프트 프레임워크로 설계한 설정을 바탕으로 ChatGPT에서 실제 GPTs를 만들고 테스트합니다."><meta name="robots" content="index, follow, max-image-preview:large"><link rel="canonical" href="https://blog.futurecraft.kr/gpts-clone-challenge-day-3.html"><meta property="og:type" content="article"><meta property="og:site_name" content="MAPIL CLASS 블로그"><meta property="og:locale" content="ko_KR"><meta property="og:title" content="[복제인간 GPTs 챌린지] 3일차"><meta property="og:description" content="마크다운·프롬프트 프레임워크로 설계한 설정을 바탕으로 ChatGPT에서 실제 GPTs를 만들고 테스트합니다."><meta property="og:url" content="https://blog.futurecraft.kr/gpts-clone-challenge-day-3.html"><meta property="og:image" content="https://blog.futurecraft.kr/og-gpts-clone-challenge-day-3.svg"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="[복제인간 GPTs 챌린지] 3일차"><meta name="twitter:description" content="마크다운·프롬프트 프레임워크로 설계한 설정을 바탕으로 ChatGPT에서 실제 GPTs를 만들고 테스트합니다."><meta name="twitter:image" content="https://blog.futurecraft.kr/og-gpts-clone-challenge-day-3.svg"><meta name="theme-color" content="#ffffff"><link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="alternate" type="application/rss+xml" title="MAPIL CLASS 블로그" href="/rss.xml"><link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css"><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@1,600&family=Montserrat:wght@700;800&family=Noto+Sans+KR:wght@400;500;600;700;800&display=swap"><link rel="stylesheet" href="/styles.css"><script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","headline":"[복제인간 GPTs 챌린지] 3일차","description":"마크다운·프롬프트 프레임워크로 설계한 설정을 바탕으로 ChatGPT에서 실제 GPTs를 만들고 테스트합니다.","image":["https://blog.futurecraft.kr/og-gpts-clone-challenge-day-3.svg"],"datePublished":"2025-01-01T09:00:00+09:00","dateModified":"2025-01-01T09:00:00+09:00","inLanguage":"ko-KR","mainEntityOfPage":{"@type":"WebPage","@id":"https://blog.futurecraft.kr/gpts-clone-challenge-day-3.html"},"author":{"@type":"Person","name":"매필녀"},"publisher":{"@type":"Organization","name":"주식회사 퓨처크래프트","url":"https://futurecraft.kr","logo":{"@type":"ImageObject","url":"https://blog.futurecraft.kr/favicon.svg"}},"articleSection":"AI 실무","keywords":"GPTs, 챌린지, ChatGPT","wordCount":1158}</script></head><body><a class="skip" href="#main">본문 바로가기</a><header class="site-header"><div class="container"><div class="header-top"><a class="logo" href="https://futurecraft.kr/main" aria-label="MAPIL CLASS 홈"><span class="m">MAPIL</span>&nbsp;<span class="c">CLASS</span></a><div class="header-cta"><a class="btn btn-primary" href="https://futurecraft.kr/main#ebook">무료 전자책 받기</a><a class="btn-text" href="https://futurecraft.kr/login">로그인/회원가입</a><button type="button" class="menu-btn" aria-label="메뉴 열기" aria-expanded="false" aria-controls="globalNav"><span></span><span></span><span></span></button></div></div><nav class="nav-row" id="globalNav" aria-label="전체 메뉴"><a href="https://futurecraft.kr/main">홈</a><a href="https://futurecraft.kr/campus">클래스</a><a href="https://futurecraft.kr/instructor">강사</a><a href="https://futurecraft.kr/instructor/apply">강사 지원</a><a href="https://futurecraft.kr/community">커뮤니티</a><a href="/" class="active" aria-current="page">블로그</a><a href="https://futurecraft.kr/main#faq">FAQ</a></nav></div></header><main id="main"><div class="article-wrap"><div class="container"><article class="article"><nav class="breadcrumb" aria-label="현재 위치"><a href="/">홈</a><span class="sep">›</span><a href="/?cat=ai">AI 실무</a><span class="sep">›</span><span aria-current="page">[복제인간 GPTs 챌린지] 3일차</span></nav><header class="article-head"><span class="pill cat-ai">AI 실무</span><h1>[복제인간 GPTs 챌린지] 3일차</h1><div class="article-byline"><div class="avatar" aria-hidden="true">M</div><div><div class="byline-name">매필녀<small>MAPIL CLASS</small></div><div class="meta"><time datetime="2025-01-01">2025.01.01 발행</time><span class="dot">3분 읽기</span></div></div></div></header><div class="article-cover"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" preserveAspectRatio="xMidYMid meet" role="img" aria-label="복제인간 GPTs 표지"><defs><linearGradient id="gc36" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0369a1"/><stop offset=".6" stop-color="#0ea5e9"/><stop offset="1" stop-color="#7dd3fc"/></linearGradient><pattern id="pgc36" width="28" height="28" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.4" fill="#fff" opacity=".16"/></pattern></defs><rect width="800" height="500" fill="url(#gc36)"/><rect width="800" height="500" fill="url(#pgc36)"/><circle cx="690" cy="90" r="190" fill="#fff" opacity=".08"/><circle cx="740" cy="420" r="120" fill="#fff" opacity=".07"/><circle cx="560" cy="330" r="60" fill="#fff" opacity=".05"/><g transform="translate(56 52)"><rect width="150" height="36" rx="18" fill="#fff" opacity=".18"/><text x="75" y="24" font-size="16" font-weight="700" fill="#fff" text-anchor="middle" font-family="Pretendard, Noto Sans KR, sans-serif">AI 실무</text></g><g transform="translate(660 50) scale(3.4)" fill="none" stroke="#fff" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" opacity=".85"><path d="M4 7h16v10H4z M8 3v4 M16 3v4 M2 11h20"/></g><g font-family="Pretendard, Noto Sans KR, sans-serif"><text x="56" y="260" font-size="46" font-weight="800" fill="#fff" letter-spacing="-1.5">복제인간 GPTs</text><text x="56" y="318" font-size="46" font-weight="800" fill="#fff" letter-spacing="-1.5">챌린지 3일차</text></g><text x="56" y="452" font-size="18" font-weight="800" fill="#fff" opacity=".75" letter-spacing="-.5" font-family="Pretendard, Noto Sans KR, sans-serif">MAPIL <tspan opacity=".8">CLASS</tspan> BLOG</text></svg></div><nav class="series-nav" aria-label="복제인간 GPTs 챌린지 시리즈"><div class="series-head"><strong>복제인간 GPTs 챌린지</strong><span>Day 0 → Day 5 시리즈</span></div><div class="series-list"><a class="series-item " href="/gpts-clone-challenge-welcome.html"><span class="series-day">Day 0</span><span class="series-title">WELCOME! 조옹님! 5일간 함께 복제인간을 제작해요!</span></a><a class="series-item " href="/gpts-clone-challenge-day-1.html"><span class="series-day">Day 1</span><span class="series-title">[복제인간 GPTs 챌린지] 1일차</span></a><a class="series-item " href="/gpts-clone-challenge-day-2.html"><span class="series-day">Day 2</span><span class="series-title">[복제인간 GPTs 챌린지] 2일차</span></a><a class="series-item is-current" href="/gpts-clone-challenge-day-3.html"><span class="series-day">Day 3</span><span class="series-title">[복제인간 GPTs 챌린지] 3일차</span></a><a class="series-item " href="/gpts-clone-challenge-day-4.html"><span class="series-day">Day 4</span><span class="series-title">[복제인간 GPTs 챌린지] 4일차</span></a><a class="series-item " href="/gpts-clone-challenge-day-5.html"><span class="series-day">Day 5</span><span class="series-title">[복제인간 GPTs 챌린지] 5일차</span></a></div><div class="series-pager"><a class="series-prev" href="/gpts-clone-challenge-day-2.html">← Day 2: [복제인간 GPTs 챌린지] 2일차</a><a class="series-next" href="/gpts-clone-challenge-day-4.html">Day 4: [복제인간 GPTs 챌린지] 4일차 →</a></div></nav><div class="prose">
+<figure class="article-figure"><img src="/images/gpts-clone-challenge-day-3/image-001.png" alt="" loading="lazy" decoding="async"></figure>
+<figure class="article-figure"><img src="/images/gpts-clone-challenge-day-3/image-002.png" alt="" loading="lazy" decoding="async"></figure>
+<hr class="section-mark" aria-hidden="true">
+<p>안녕하세요, 조옹 초보 과학자님!</p>
+<p>어제는 복제인간의 외형을 디자인하고, 체계적인 프롬프트 작성 방법까지 마스터했어요. 이제 여러분의 복제인간에게 <strong>"영혼"</strong>을 불어넣는 작업을 시작할 차례입니다.</p>
+<p>복제인간의 겉모습은 완성했지만, 진정한 실험의 성공은 이제부터예요.</p>
+<p>우리는 복제인간에게 개성과 전문성을 심어줄 핵심 요소, 바로 GPTs를 설계할 겁니다.</p>
+<p>GPTs는 단순히 지시를 수행하는 도구가 아닙니다. 명확하고 전략적인 설계를 통해 특정한 <strong>역할, 목표, 그리고 지능을 가진 목적 지향적 복제인간</strong>으로 완성될 수 있어요.</p>
+<p>오늘은 이를 위한 실질적이고 단계적인 방법을 배우게 됩니다.</p>
+<p>조옹 초보 과학자님만의 독창적인 GPTs를 설계할 준비 되셨나요? 🧠✨</p>
+<hr class="section-mark" aria-hidden="true">
+<hr />
+<p>초보 과학자를 위한 30초 설명: GPTs란 무엇인가요?🧪🔬</p>
+<p>GPTs는 AI 모델의 새로운 인스턴스를 만들어내는 구조입니다. 쉽게 말해, 특정한 목적을 가진 AI를 만드는 과정입니다. 이때 GPTs를 설계하는 두 가지 주요 방법이 있습니다: 만들기(Create)와 구성(Configure)이에요.</p>
+<ul>
+<li>
+<p>만들기(Create): '만들기'는 GPT와 직접 대화하면서 간단한 봇을 설계하는 방식입니다. 예를 들어, 챗봇에게 역할과 간단한 지침을 입력하면 바로 작동합니다. 만들기로 챗봇을 만드는 것에는 정교한 작업이 한계가 있어 오늘 미션에서는 구성(Configure)을 사용합니다.</p>
+</li>
+<li>
+<p>구성(Configure): '구성'은 더 정밀하고 전문적인 GPT를 설계할 때 사용하는 방식입니다. 구체적인 프롬프트를 작성하고, 역할, 목표, 제약사항을 명확히 정의하여 복잡한 작업도 처리할 수 있습니다. 또한, API를 활용해 외부 서비스와 연동할 수 있는 고급 기능도 제공합니다. 보다 전문적이고 맞춤화된 봇을 만들고자 할 때 추천됩니다.</p>
+</li>
+</ul>
+<hr />
+<hr class="section-mark" aria-hidden="true">
+<h2>🎯 오늘의 목표</h2>
+<p><strong>새로운 복제인간(GPTs) 설계 및 생성하기</strong></p>
+<ul>
+<li>새로운 복제인간을 설계하고 생성해보세요.</li>
+<li>복제인간에게 1개의 역할(Role)을 설정하고 각 역할에 맞는 목표(Goal)를 추가하세요.</li>
+<li>생성된 복제인간을 테스트하고 피드백을 기반으로 수정하세요.</li>
+</ul>
+<hr class="section-mark" aria-hidden="true">
+<hr />
+<hr class="section-mark" aria-hidden="true">
+<h2>STEP 1. 마크다운과 프롬프트 프레임워크로 설계하기</h2>
+<p>마크다운과 프롬프트 프레임워크에 대한 자세한 내용은 2일차 뉴스레터를 참고하세요. 2일차에서는 마크다운 문법의 기본 구조와 활용법, 그리고 RCGRC와 같은 프롬프트 프레임워크를 활용하여 체계적인 GPTs 설계 방법을 상세히 다루고 있습니다. 구체적인 예시와 작성 가이드를 확인해 보세요!</p>
+<h3>마크다운 활용</h3>
+<p>마크다운은 복제인간의 설계도를 명확하고 깔끔하게 작성할 수 있는 강력한 도구입니다.<br />
+아래는 예시입니다.</p>
+<h2>복제인간 설정</h2>
+<h2>기본 정보</h2>
+<ul>
+<li>이름: [이름]</li>
+<li>전문 분야: [분야]</li>
+<li>성격: [성격]</li>
+</ul>
+<h2>주요 기능</h2>
+<ol>
+<li>[주요 기능 1]</li>
+<li>[주요 기능 2]</li>
+<li>[주요 기능 3]</li>
+</ol>
+<h2>응답 스타일</h2>
+<blockquote>
+<p>[응답 스타일 설명]</p>
+</blockquote>
+<h3>제약사항</h3>
+<ul>
+<li>[ ] 제약사항 1</li>
+<li>[ ] 제약사항 2</li>
+<li>[ ] 제약사항 3</li>
+</ul>
+<h3>프롬프트 프레임워크 적용</h3>
+<p>프롬프트 프레임워크를 활용하여 GPTs의 역할과 작업 지침을 명확히 설정하세요.</p>
+<p>Role (역할): "너는 20년 경력의 미슐랭 스타 셰프야."<br />
+Context (맥락): "초보 요리사들을 위한 교육 자료를 제공해야 해."<br />
+Goal (목표): "파스타 요리법을 상세히 설명하고, 초보자를 위한 팁을 포함해."<br />
+Result (결과): "단계별 레시피, 필요한 재료 목록, 요리 과정 팁"<br />
+Constraint (제약): "전문 용어를 최소화하고, 간단한 재료만 사용해."</p>
+<hr class="section-mark" aria-hidden="true">
+<hr />
+<hr class="section-mark" aria-hidden="true">
+<h2>STEP 2. GPTs 생성 및 테스트</h2>
+<h3>복제인간 만들기 단계별 가이드</h3>
+<figure class="article-figure"><img src="/images/gpts-clone-challenge-day-3/image-003.png" alt="" loading="lazy" decoding="async"></figure>
+<p><strong>실험실 입장하기</strong></p>
+<ul>
+<li>Chat GPT 공식 웹사이트 접속</li>
+<li>왼쪽 상단의 'GPT 탐색' 메뉴 클릭 (<a href="https://chatgpt.com/gpts" target="_blank" rel="noopener">https://chatgpt.com/gpts</a>)</li>
+</ul>
+<figure class="article-figure"><img src="/images/gpts-clone-challenge-day-3/image-004.png" alt="" loading="lazy" decoding="async"></figure>
+<p><strong>새로운 복제인간 제작</strong></p>
+<figure class="article-figure"><img src="/images/gpts-clone-challenge-day-3/image-005.png" alt="" loading="lazy" decoding="async"></figure>
+<ul>
+<li><strong>' + 만들기'</strong>버튼 클릭</li>
+<li>이제 여러분만의 첫 복제인간을 만들 준비가 끝났습니다!</li>
+</ul>
+<p>상단의 <strong>"구성"</strong>버튼을 클릭해주세요.</p>
+<figure class="article-figure"><img src="/images/gpts-clone-challenge-day-3/image-006.png" alt="" loading="lazy" decoding="async"></figure>
+<h3>구성 모드로 복제 인간 생성하기</h3>
+<hr />
+<figure class="article-figure"><img src="/images/gpts-clone-challenge-day-3/image-007.png" alt="" loading="lazy" decoding="async"></figure>
+<h3>1. 이름</h3>
+<p>설명: GPT의 정체성을 단 한 줄로 드러내는 첫인상입니다.</p>
+<p>작성 팁: 간결하게, 명확하게, 직관적으로!</p>
+<p>예시:</p>
+<ul>
+<li>“개인 영어 튜터”</li>
+<li>“퇴근 후 뭐 먹지? 레시피 AI”</li>
+<li>“비즈니스 문서 작성 비서”</li>
+<li>“스타트업 아이디어 챗봇”</li>
+</ul>
+<hr />
+<figure class="article-figure"><img src="/images/gpts-clone-challenge-day-3/image-008.png" alt="" loading="lazy" decoding="async"></figure>
+<h3>2. 설명</h3>
+<p>설명: GPT가 어떤 역할을 하는지 요약하는 짧은 한 문장.</p>
+<p>작성 팁: 기능 + 누구를 위한 것인지를 포함해 작성하세요.</p>
+<p>실질적으로 봇 작동에는 관여를 안하는 부분이니 가볍게 적어주세요.</p>
+<p>예시:</p>
+<ul>
+<li>"이 GPT는 영어 공부를 돕는 맞춤형 문법 교정 도구입니다."</li>
+<li>"냉장고 속 재료로 간단한 저녁 메뉴를 추천합니다."</li>
+<li>"스타트업 기획자를 위한 사업 아이디어 브레인스토밍 AI입니다."</li>
+</ul>
+<hr />
+<figure class="article-figure"><img src="/images/gpts-clone-challenge-day-3/image-009.png" alt="" loading="lazy" decoding="async"></figure>
+<hr />
+<h3>3. 지침</h3>
+<p>설명: 이 GPT가 어떻게 행동해야 하는지를 명령을 작성하는 곳,</p>
+<p><strong>2일차에서 배웠던 프롬프트 작성법</strong>을 적극 활용해보세요.</p>
+<p>작성 팁: 1) 할 일과 2) 하지 말아야 할 일을 명확하게 작성해도 좋습니다.</p>
+<p>예시:</p>
+<ul>
+<li>
+<h2>할 일:</h2>
+</li>
+<li>
+<ul>
+<li>"사용자의 질문에 명확하고 실용적인 답을 제공하세요."</li>
+</ul>
+</li>
+<li>"요청 시 단계별로 설명해 주세요."</li>
+<li>
+<h2>하지 말아야 할 일:</h2>
+</li>
+<li>
+<ul>
+<li>"불법적이거나 비윤리적인 내용에 대해 답변하지 마세요."</li>
+</ul>
+</li>
+<li>"주제와 관련 없는 답변은 제공하지 마세요."</li>
+</ul>
+<hr />
+<figure class="article-figure"><img src="/images/gpts-clone-challenge-day-3/image-010.png" alt="" loading="lazy" decoding="async"></figure>
+<hr />
+<h3>4. 대화 스타터</h3>
+<p>설명: 사용자가 처음 GPT를 만났을 때 입력할 만한 예시 질문입니다.</p>
+<p>작성 팁: 이 GPT에게 하면 좋을 질문을 1~3개 넣으세요.</p>
+<p>예시:</p>
+<ul>
+<li>영어 문법 GPT:</li>
+<li>
+<ul>
+<li>"이 문장 맞게 쓴 건지 알려줘”</li>
+</ul>
+</li>
+<li>"영어 에세이 교정 좀 해줘."</li>
+<li>레시피 추천 GPT:</li>
+<li>
+<ul>
+<li>"냉장고에 계란, 우유, 버섯이 있어. 뭐 만들어 먹지?"</li>
+</ul>
+</li>
+<li>"퇴근 후 20분 안에 만들 수 있는 저녁 메뉴 추천해줘."</li>
+<li>스타트업 기획 GPT:</li>
+<li>
+<ul>
+<li>"온라인 쇼핑몰을 위한 사업 아이디어 브레인스토밍 해줘."</li>
+</ul>
+</li>
+<li>"기획서 작성 시 필수로 들어가야 할 항목은 뭐야?"</li>
+</ul>
+<hr />
+<figure class="article-figure"><img src="/images/gpts-clone-challenge-day-3/image-011.png" alt="" loading="lazy" decoding="async"></figure>
+<h2>5. 지식 (파일 업로드)</h2>
+<p>설명: GPT가 더 정확하게 대화할 수 있도록 참고 파일을 업로드하는 기능입니다.</p>
+<p>활용 예시:</p>
+<ul>
+<li><strong>FAQ</strong>나 <strong>설명서 파일</strong>을 올려 고객 응대 AI로 활용하기.</li>
+<li><strong>사업 관련 데이터</strong>나 <strong>기존 기획서 파일</strong>을 업로드해 맞춤형 조언 받기.</li>
+</ul>
+<p><strong>지식에 업로드 가능한 파일 확장자</strong></p>
+<figure class="article-figure"><img src="/images/gpts-clone-challenge-day-3/image-012.png" alt="" loading="lazy" decoding="async"></figure>
+<p>Tip: 큰 파일을 한번에 넣기 보다는 gpts가 이해하기 쉽게 <strong>목차별, 주제별</strong>로 파일을 나눠서 넣는 것이 좋습니다.</p>
+<hr />
+<figure class="article-figure"><img src="/images/gpts-clone-challenge-day-3/image-013.png" alt="" loading="lazy" decoding="async"></figure>
+<h2>6. 기능 선택</h2>
+<p>설명: GPT의 성능을 확장하는 기능입니다.</p>
+<ul>
+<li>웹 검색: 실시간 정보 제공. (뉴스나 최신 정보 필요할 때 유용!)</li>
+<li>캔버스: 텍스트와 함께 시각적 작업을 수행할 수 있는 기능. (마인드맵, 플로우차트, 데이터 시각화)</li>
+<li>DALL·E 이미지 생성: 텍스트를 바탕으로 AI 이미지 생성. (디자인 참고용, 아이디어 시각화)</li>
+<li>코드 인터프리터: 복잡한 계산, 데이터 분석, 코드 실행.</li>
+</ul>
+<hr />
+<p>GPTs 제작 시 가장 중요한 3가지</p>
+<p>목적을 명확히 하세요.<br />
+◦ GPT가 무엇을 위해 만들어졌는지 분명히 정의해야 합니다.<br />
+◦ 예: "사용자의 비즈니스 아이디어를 정리해주는 도구."</p>
+<p>◦ GPT는 구체적인 지침을 줘야 원하는 결과를 낼 수 있습니다.<br />
+◦ 예: "3단계로 설명하고, 마크다운 형식으로 답변하라."</p>
+<p>◦ 완벽한 GPT를 만들려 하지 말고, 작은 기능부터 만들어 테스트하며 점진적으로 발전시키는 게 중요합니다.</p>
+<p>선배 과학자의 TIP</p>
+<h2>7. 만들기</h2>
+<figure class="article-figure"><img src="/images/gpts-clone-challenge-day-3/image-014.png" alt="" loading="lazy" decoding="async"></figure>
+<p>화면 맨 오른쪽 상단에 <strong>"만들기"</strong>버튼을 클릭하면 봇을 생성할 수 있습니다.</p>
+<figure class="article-figure"><img src="/images/gpts-clone-challenge-day-3/image-015.png" alt="" loading="lazy" decoding="async"></figure>
+<p>그 다음 저장을 누르신 후 링크를 아이콘을 눌러서 복사하면 다른 사람들에게 링크로 만든봇을 공유할 수 있어요!</p>
+<p><strong>(CHAT GPT 가입자만 사용 가능, 무료 사용자는 봇 메시지 40개 제한)</strong></p>
+<figure class="article-figure"><img src="/images/gpts-clone-challenge-day-3/image-016.png" alt="" loading="lazy" decoding="async"></figure>
+<h2>예시 결과물</h2>
+<p><strong>이름 : 책 실행해주는 조온봇설명 : 책의 요약본 PDF를 넣거나, 책의 이름과 저자와 정보를 넣으면 그 책을 나에게 적용하게 만들게 도와주는 봇입니다.</strong></p>
+<figure class="article-figure"><img src="/images/gpts-clone-challenge-day-3/image-017.png" alt="" loading="lazy" decoding="async"></figure>
+<p><strong>봇 링크와 프롬프트 보러가기 :</strong></p>
+<p><a href="https://cafe.naver.com/mapilnyeo/16030" target="_blank" rel="noopener">https://cafe.naver.com/mapilnyeo/16030</a></p>
+<hr class="section-mark" aria-hidden="true">
+<hr />
+<hr class="section-mark" aria-hidden="true">
+<h2>오늘의 핵심 정리</h2>
+<h3>오늘의 목표</h3>
+<ul>
+<li>프롬프트 작성법과 마크다운을 활용해 GPT 지침 작성 및 완성</li>
+</ul>
+<h3>핵심 구성</h3>
+<ol>
+<li>이름: GPT의 역할을 간단히 표현 (예: "비즈니스 AI")</li>
+<li>설명: GPT의 기능과 목적 한 줄 요약</li>
+<li>지침:</li>
+<li>대화 스타터: 예시 질문 제시 ("새로운 아이디어 정리해줘")</li>
+<li>기능 설정: 캔버스, DALL·E, 코드 인터프리터 등 필요에 따라 선택</li>
+</ol>
+<hr />
+<hr class="section-mark" aria-hidden="true">
+<h2>📝 미션 제출 안내</h2>
+<ul>
+<li>네이버 밴드 업로드</li>
+<li>
+<ul>
+<li>챌린지 전용 네이버 밴드에 로그인합니다.</li>
+</ul>
+</li>
+<li>'<strong>미션_인증</strong>' 게시판에 새로운 게시글로 내용을 업로드합니다.</li>
+<li>
+<p>아래 항목들을 포함하여 작성하세요.</p>
+</li>
+<li>
+<p><strong>복제인간의 역할/목적 설명</strong></p>
+</li>
+<li>
+<ul>
+<li>복제인간의 이름과 핵심 역할, 목적을 작성하세요.</li>
+</ul>
+</li>
+<li>예: "정식당 수석 쉐프 AI – 초보자를 위한 현대 한식 레시피 제공"</li>
+<li><strong>만든 복제인간(GPTs) URL 공유</strong></li>
+<li>
+<ul>
+<li><strong>작성한 프롬프트</strong>를 공유해주세요.</li>
+</ul>
+</li>
+<li><strong>만든 복제인간의 URL</strong>을 공유해주세요.</li>
+<li>간단한 소감</li>
+</ul>
+<hr class="section-mark" aria-hidden="true"><p class="source-note">원문: <a href="https://maily.so/mapilnyeo/posts/5xrxq3mjo2v" target="_blank" rel="noopener">매필녀 뉴스레터</a></p>
+</div><div class="article-tags tags"><a href="/?q=GPTs"><span>#GPTs</span></a><a href="/?q=챌린지"><span>#챌린지</span></a><a href="/?q=ChatGPT"><span>#ChatGPT</span></a></div><aside class="post-cta"><div><h2>AI 실무, 제대로 배우고 싶다면</h2><p>나에게 맞는 클래스를 MAPIL CLASS에서 찾아보세요.</p></div><a class="btn btn-primary btn-lg" href="https://futurecraft.kr">MAPIL CLASS 강의 보러가기 →</a></aside><nav class="post-nav" aria-label="이전/다음 글"><a class="prev" href="/gpts-clone-challenge-day-2.html"><div class="dir">← 이전 글</div><div class="t">[복제인간 GPTs 챌린지] 2일차</div></a><a class="next" href="/gpts-clone-challenge-day-4.html"><div class="dir">다음 글 →</div><div class="t">[복제인간 GPTs 챌린지] 4일차</div></a></nav></article><section class="related"><h2>함께 읽으면 좋은 글</h2><div class="grid"><a class="card" href="/gpts-clone-challenge-day-2.html" data-cat="ai" data-search="[복제인간 gpts 챌린지] 2일차 프롬프트 작성의 기초인 마크다운과 구조화된 프롬프트 프레임워크를 배워 복제인간 dna를 설계합니다. ai 실무 gpts 챌린지 마크다운"><div class="thumb"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" preserveAspectRatio="xMidYMid meet" role="img" aria-label="복제인간 GPTs 표지"><defs><linearGradient id="gr160" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0f1623"/><stop offset=".6" stop-color="#1d2a44"/><stop offset="1" stop-color="#3182f6"/></linearGradient><pattern id="pgr160" width="28" height="28" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.4" fill="#fff" opacity=".16"/></pattern></defs><rect width="800" height="500" fill="url(#gr160)"/><rect width="800" height="500" fill="url(#pgr160)"/><circle cx="690" cy="90" r="190" fill="#fff" opacity=".08"/><circle cx="740" cy="420" r="120" fill="#fff" opacity=".07"/><circle cx="560" cy="330" r="60" fill="#fff" opacity=".05"/><g transform="translate(56 52)"><rect width="150" height="36" rx="18" fill="#fff" opacity=".18"/><text x="75" y="24" font-size="16" font-weight="700" fill="#fff" text-anchor="middle" font-family="Pretendard, Noto Sans KR, sans-serif">AI 실무</text></g><g transform="translate(660 50) scale(3.4)" fill="none" stroke="#fff" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" opacity=".85"><path d="M3 10v4a1 1 0 001 1h3l7 4V5L7 9H4a1 1 0 00-1 1z"/></g><g font-family="Pretendard, Noto Sans KR, sans-serif"><text x="56" y="260" font-size="46" font-weight="800" fill="#fff" letter-spacing="-1.5">복제인간 GPTs</text><text x="56" y="318" font-size="46" font-weight="800" fill="#fff" letter-spacing="-1.5">챌린지 2일차</text></g><text x="56" y="452" font-size="18" font-weight="800" fill="#fff" opacity=".75" letter-spacing="-.5" font-family="Pretendard, Noto Sans KR, sans-serif">MAPIL <tspan opacity=".8">CLASS</tspan> BLOG</text></svg></div><div class="card-body"><div class="card-top"><span class="pill cat-ai">AI 실무</span></div><h3>[복제인간 GPTs 챌린지] 2일차</h3><p class="summary">프롬프트 작성의 기초인 마크다운과 구조화된 프롬프트 프레임워크를 배워 복제인간 DNA를 설계합니다.</p><div class="meta"><time datetime="2024-12-31">2024.12.31</time><span class="dot">3분 읽기</span></div><div class="tags" style="margin-top:10px"><span>#GPTs</span><span>#챌린지</span><span>#마크다운</span></div></div></a><a class="card" href="/gpts-clone-challenge-day-4.html" data-cat="ai" data-search="[복제인간 gpts 챌린지] 4일차 할루시네이션이란 무엇인지, 복제인간이 거짓말을 줄이도록 프롬프트를 설계하는 방법을 실습합니다. ai 실무 gpts 챌린지 할루시네이션"><div class="thumb"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" preserveAspectRatio="xMidYMid meet" role="img" aria-label="복제인간 GPTs 표지"><defs><linearGradient id="gr161" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#7c3aed"/><stop offset=".6" stop-color="#8b5cf6"/><stop offset="1" stop-color="#c4b5fd"/></linearGradient><pattern id="pgr161" width="28" height="28" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.4" fill="#fff" opacity=".16"/></pattern></defs><rect width="800" height="500" fill="url(#gr161)"/><rect width="800" height="500" fill="url(#pgr161)"/><circle cx="690" cy="90" r="190" fill="#fff" opacity=".08"/><circle cx="740" cy="420" r="120" fill="#fff" opacity=".07"/><circle cx="560" cy="330" r="60" fill="#fff" opacity=".05"/><g transform="translate(56 52)"><rect width="150" height="36" rx="18" fill="#fff" opacity=".18"/><text x="75" y="24" font-size="16" font-weight="700" fill="#fff" text-anchor="middle" font-family="Pretendard, Noto Sans KR, sans-serif">AI 실무</text></g><g transform="translate(660 50) scale(3.4)" fill="none" stroke="#fff" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" opacity=".85"><path d="M12 3a7 7 0 00-7 7c0 5 7 11 7 11s7-6 7-11a7 7 0 00-7-7z"/></g><g font-family="Pretendard, Noto Sans KR, sans-serif"><text x="56" y="260" font-size="46" font-weight="800" fill="#fff" letter-spacing="-1.5">복제인간 GPTs</text><text x="56" y="318" font-size="46" font-weight="800" fill="#fff" letter-spacing="-1.5">챌린지 4일차</text></g><text x="56" y="452" font-size="18" font-weight="800" fill="#fff" opacity=".75" letter-spacing="-.5" font-family="Pretendard, Noto Sans KR, sans-serif">MAPIL <tspan opacity=".8">CLASS</tspan> BLOG</text></svg></div><div class="card-body"><div class="card-top"><span class="pill cat-ai">AI 실무</span></div><h3>[복제인간 GPTs 챌린지] 4일차</h3><p class="summary">할루시네이션이란 무엇인지, 복제인간이 거짓말을 줄이도록 프롬프트를 설계하는 방법을 실습합니다.</p><div class="meta"><time datetime="2025-01-02">2025.01.02</time><span class="dot">3분 읽기</span></div><div class="tags" style="margin-top:10px"><span>#GPTs</span><span>#챌린지</span><span>#할루시네이션</span></div></div></a><a class="card" href="/ai-workflow-automation-guide.html" data-cat="ai" data-search="ai 업무 자동화 입문 가이드: 반복 업무부터 줄이는 5단계 자동화는 거창한 개발이 아니라 &#x27;반복되는 일&#x27;을 찾아내는 데서 시작합니다. 직장인이 이번 주부터 적용할 수 있는 5단계 순서를 정리했습니다. ai 실무 업무 자동화 chatgpt 생산성"><div class="thumb"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" preserveAspectRatio="xMidYMid meet" role="img" aria-label="AI 업무 자동화 표지"><defs><linearGradient id="gr162" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1b64da"/><stop offset=".6" stop-color="#3182f6"/><stop offset="1" stop-color="#7db3ff"/></linearGradient><pattern id="pgr162" width="28" height="28" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.4" fill="#fff" opacity=".16"/></pattern></defs><rect width="800" height="500" fill="url(#gr162)"/><rect width="800" height="500" fill="url(#pgr162)"/><circle cx="690" cy="90" r="190" fill="#fff" opacity=".08"/><circle cx="740" cy="420" r="120" fill="#fff" opacity=".07"/><circle cx="560" cy="330" r="60" fill="#fff" opacity=".05"/><g transform="translate(56 52)"><rect width="150" height="36" rx="18" fill="#fff" opacity=".18"/><text x="75" y="24" font-size="16" font-weight="700" fill="#fff" text-anchor="middle" font-family="Pretendard, Noto Sans KR, sans-serif">AI 실무</text></g><g transform="translate(660 50) scale(3.4)" fill="none" stroke="#fff" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" opacity=".85"><path d="M4 7h16a1 1 0 011 1v8a1 1 0 01-1 1H4a1 1 0 01-1-1V8a1 1 0 011-1z M8 11h8"/></g><g font-family="Pretendard, Noto Sans KR, sans-serif"><text x="56" y="260" font-size="46" font-weight="800" fill="#fff" letter-spacing="-1.5">AI 업무 자동화</text><text x="56" y="318" font-size="46" font-weight="800" fill="#fff" letter-spacing="-1.5">5단계 가이드</text></g><text x="56" y="452" font-size="18" font-weight="800" fill="#fff" opacity=".75" letter-spacing="-.5" font-family="Pretendard, Noto Sans KR, sans-serif">MAPIL <tspan opacity=".8">CLASS</tspan> BLOG</text></svg></div><div class="card-body"><div class="card-top"><span class="pill cat-ai">AI 실무</span></div><h3>AI 업무 자동화 입문 가이드: 반복 업무부터 줄이는 5단계</h3><p class="summary">자동화는 거창한 개발이 아니라 &#x27;반복되는 일&#x27;을 찾아내는 데서 시작합니다. 직장인이 이번 주부터 적용할 수 있는 5단계 순서를 정리했습니다.</p><div class="meta"><time datetime="2026-12-22">2026.12.22</time><span class="dot">2분 읽기</span></div><div class="tags" style="margin-top:10px"><span>#업무 자동화</span><span>#ChatGPT</span><span>#생산성</span></div></div></a></div></section></div></div><section class="container"><div class="cta-banner"><div class="txt"><div class="kicker">MAPIL CLASS</div><h2>AI 실무, 혼자 고민하지 마세요<br>MAPIL CLASS에서 바로 시작하기</h2><p>ChatGPT 기초부터 나만의 AI 에이전트까지, 나에게 맞는 클래스를 만나보세요.</p></div><div class="actions"><a class="btn btn-yellow btn-lg" href="https://futurecraft.kr">강의 보러가기 →</a><a class="btn btn-white btn-lg" href="https://futurecraft.kr">무료 전자책 받기</a></div></div></section></main><footer class="site-footer"><div class="container footer-inner"><div class="footer-top"><div><a class="footer-logo" href="https://futurecraft.kr/main" aria-label="MAPIL CLASS 홈"><span class="m">MAPIL</span>&nbsp;<span class="c">CLASS</span></a><div class="footer-info">회사명 : 주식회사 퓨처크래프트 | 대표 : 임수정<br>사업자등록번호 : 291-87-03579 | 주소 : 서울특별시 광진구 천호대로 536, 7층 730호<br>TEL : 0507-0178-6962 | 이메일 : <a href="mailto:help@futurecraft.kr">help@futurecraft.kr</a><br>© 2026 MAPIL CLASS. All rights reserved.</div></div><nav class="footer-links" aria-label="푸터 메뉴"><a href="https://futurecraft.kr/terms?tab=0">이용약관</a><a href="https://futurecraft.kr/terms?tab=1">개인정보 처리방침</a><a href="https://futurecraft.kr/instructor/apply">강사 지원</a><a href="http://pf.kakao.com/_GJhxhX/chat" target="_blank" rel="noopener">1:1 문의</a></nav></div><div class="footer-tagline" aria-hidden="true">Your Class, Your Way.</div></div></footer><script>(function(){var btn=document.querySelector(".menu-btn");var nav=document.getElementById("globalNav");if(!btn||!nav)return;btn.addEventListener("click",function(){var open=document.body.classList.toggle("nav-open");btn.setAttribute("aria-expanded",open?"true":"false");btn.setAttribute("aria-label",open?"메뉴 닫기":"메뉴 열기");});})();</script></body></html>
